@@ -13,23 +13,23 @@ wheels = [
 
 [[package]]
 name = "frida"
-version = "17.30.0"
+version = "17.31.1"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/4e/b1/bce817a07f08313150a30bf945da5701007f34cae50ba9fad33312558185/frida-17.30.0.tar.gz", hash = "sha256:970378aed71fbb56f147d2b1ea0cbc3a4b6189afba51dc85058bf04fd73939a8", size = 1114897, upload-time = "2026-11-30T18:10:52.638Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/5a/b5/c57ec15fe9402d0a08578367022b26238dbb21e67c7e6335ecf8bc2e93f1/frida-17.31.1.tar.gz", hash = "sha256:a013dcd72e1e2af5a001a7c07ff57e25241923c86671c6df9e58410115daf73f", size = 1114940, upload-time = "2026-12-08T12:12:21.594Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/ff/b4/4a5aa9cffe7a40b6bc657c6a5431df24584e799c3ff0b6c35585faef5a85/frida-17.30.0-cp37-abi3-macosx_10_13_x86_64.whl", hash = "sha256:3751de0ba6dab1cf03d17c2dfd8bcd1f43ad89af19d68e3a7be8ac5af0f7691b", size = 35129170, upload-time = "2026-11-30T18:10:07.159Z" },
-    { url = "https://files.pythonhosted.org/packages/16/54/f360a1dcfce46da372a3172937d7378a733d7af6be96648ec1f11bd25540/frida-17.30.0-cp37-abi3-macosx_11_0_arm64.whl", hash = "sha256:c476d37796a3f10764e5ba3c37c6ee460d3ab98ff70b0bd7cff4371716f1774e", size = 48323639, upload-time = "2026-11-30T18:10:13.584Z" },
-    { url = "https://files.pythonhosted.org/packages/92/e4/84d1a4c5582b65683115dc79fda050ac3e3ae943689813f29163f274312a/frida-17.30.0-cp37-abi3-manylinux1_i686.whl", hash = "sha256:753fa6b8c5b75c5127a7bfe2da874e81f3cfac6a9aef4d0b58605877969a438d", size = 31388581, upload-time = "2026-11-30T18:10:16.841Z" },
-    { url = "https://files.pythonhosted.org/packages/2a/4b/c36d0036cc6bf1bd980cf6a89096e52a41905bb6ff28a1c6d3c3969f8a74/frida-17.30.0-cp37-abi3-manylinux1_x86_64.whl", hash = "sha256:2f769d7a16d7d789ad1072bb9784be73fe0e37406dbe7f741bc2f55448d76e47", size = 52900474, upload-time = "2026-11-30T18:10:19.755Z" },
-    { url = "https://files.pythonhosted.org/packages/85/b5/a8358b5322772eab8ec7a7844d7517953bf0ac530e533bdcee7eec91531a/frida-17.30.0-cp37-abi3-manylinux2014_aarch64.whl", hash = "sha256:4b1149a4997a3b7e93853f80183d479e49656f19c6602427a24c6d517e1050a2", size = 38572534, upload-time = "2026-11-30T18:10:22.777Z" },
-    { url = "https://files.pythonhosted.org/packages/44/37/e9a454b8ddf544a8e9cc0d5c5d0274ade4f64b11a0fd7ca18059cfd61c6c/frida-17.30.0-cp37-abi3-manylinux2014_armv7l.whl", hash = "sha256:aa2a938a71c2fb4f82aaf262deaff726eee312a7aa73e4c91ed4ae4148dd35a4", size = 28535091, upload-time = "2026-11-30T18:10:25.65Z" },
-    { url = "https://files.pythonhosted.org/packages/1e/05/16279626430dd367d856e1c0cc255c9dc6ee4fe5f9d605369533a5d9b11c/frida-17.30.0-cp37-abi3-manylinux_2_17_aarch64.whl", hash = "sha256:69c1eaa07b728120c5e819644c9f076b5ca7c404e89102d25f741d9641f1f02d", size = 38572533, upload-time = "2026-11-30T18:10:28.575Z" },
-    { url = "https://files.pythonhosted.org/packages/32/bd/728499f965ec212914b9c6517f13296e5a00c98288648d1046dbdc7d8737/frida-17.30.0-cp37-abi3-manylinux_2_17_armv7l.whl", hash = "sha256:dbce44a556773b6c84992e3d159ebda2b5f3423886423ee2d4e7f41647703c89", size = 28535091, upload-time = "2026-11-30T18:10:31.95Z" },
-    { url = "https://files.pythonhosted.org/packages/18/4c/2eaeee11f86ba41ae71c92dce8c569589691dfc135c2cabe31feb00376ed/frida-17.30.0-cp37-abi3-manylinux_2_5_i686.whl", hash = "sha256:0b186a710d1934f9a7a13cdcd270ba9c4f1a9c55150db07fd24b53ed4cb28578", size = 31388585, upload-time = "2026-11-30T18:10:35.098Z" },
-    { url = "https://files.pythonhosted.org/packages/51/0e/0d794c6d3d6ff9a8bb7cb4f7b6389467f42a0729f86c922ace7c4635e06f/frida-17.30.0-cp37-abi3-manylinux_2_5_x86_64.whl", hash = "sha256:b4326c94e03e3a64514b047712c8ccff468dc3c0d7f00c35f990137c747f5f4c", size = 52900477, upload-time = "2026-11-30T18:10:38.269Z" },
-    { url = "https://files.pythonhosted.org/packages/c2/10/c905671fbb620750143840dcea5356fd826cb59f0691f60e7f8c2cd6e334/frida-17.30.0-cp37-abi3-win32.whl", hash = "sha256:3b3cf07d2336981ea2064480edbc8920b06bab7421e4d4e7d9fb120f11a9a037", size = 55027280, upload-time = "2026-11-30T18:10:41.99Z" },
-    { url = "https://files.pythonhosted.org/packages/8e/83/95d4a960612a9be906486906579a70200aae55dd419067064c8e36df682b/frida-17.30.0-cp37-abi3-win_amd64.whl", hash = "sha256:047e744bcdcc9e811d43bb512d74209c707fb4867577c12595b6c7bea2c673e2", size = 61347625, upload-time = "2026-11-30T18:10:45.852Z" },
-    { url = "https://files.pythonhosted.org/packages/1c/dd/7feebb94464cbf1fa492cbaf23148b3808810a2c017d5b4539c40bdcf925/frida-17.30.0-cp37-abi3-win_arm64.whl", hash = "sha256:d87598c9afef0e40b5a5b22a34ef60c2398085237cce90807153a13bb55e5f5f", size = 72837828, upload-time = "2026-11-30T18:10:50.084Z" },
+    { url = "https://files.pythonhosted.org/packages/28/0d/3ca39b8f3415e100866015e60905ba8b94b0b772df4a481fae50f085e250/frida-17.31.1-cp37-abi3-macosx_10_13_x86_64.whl", hash = "sha256:ef468488b1ad3cf0f01a2fa3a341448ea3036f1080937da4c2fa8d5a363e34c9", size = 35136028, upload-time = "2026-12-08T12:11:32.425Z" },
+    { url = "https://files.pythonhosted.org/packages/7f/41/12e6e14ac0413aff0ec8b2bfe8bea614c049134a070ee4916ca257bd25ac/frida-17.31.1-cp37-abi3-macosx_11_0_arm64.whl", hash = "sha256:8c211f8ebfde16d8eee1e022034c2269c483782bdb398ac05552dd6f8416959b", size = 48360949, upload-time = "2026-12-08T12:11:37.184Z" },
+    { url = "https://files.pythonhosted.org/packages/86/f4/0d4d1f81b23b91d6c27de8013ae194b0d5677bf118b2b62322b833a75e26/frida-17.31.1-cp37-abi3-manylinux1_i686.whl", hash = "sha256:df54b70f377ee8dbf4bc427bf0a09c7c52a75a83bb9aa3bc10bff140e02a22da", size = 31384984, upload-time = "2026-12-08T12:11:40.896Z" },
+    { url = "https://files.pythonhosted.org/packages/dc/58/273ada7a7ef943b99abb2e52a92dca4eb53398b27c47ad82039b82202bd3/frida-17.31.1-cp37-abi3-manylinux1_x86_64.whl", hash = "sha256:b9abfd9455ea1b24bc3d633431fea044d880c5186ab0a71ba6b9ff3f9c6be99a", size = 52912603, upload-time = "2026-12-08T12:11:44.342Z" },
+    { url = "https://files.pythonhosted.org/packages/6b/90/a612554a6e9cd5cca15798d66ec911ba870f50424221401f10b1eb68e9fd/frida-17.31.1-cp37-abi3-manylinux2014_aarch64.whl", hash = "sha256:8f14d38f704cd83e166a7e8e5fe927d64171594be79a8de04245b8094350fb46", size = 38585053, upload-time = "2026-12-08T12:11:47.638Z" },
+    { url = "https://files.pythonhosted.org/packages/2b/1a/99b643eff6effb2c76eb63316775c532e2233fae4ced11d6cae5a0794390/frida-17.31.1-cp37-abi3-manylinux2014_armv7l.whl", hash = "sha256:e5672c7e9a71688b282430f2973c4573a55b0a6c9bf077873878e3c5d2be3de5", size = 28539617, upload-time = "2026-12-08T12:11:50.974Z" },
+    { url = "https://files.pythonhosted.org/packages/80/1f/e0e266714705999b2cc9226922c3bf718ddee1929e4bdf25fa67e9734793/frida-17.31.1-cp37-abi3-manylinux_2_17_aarch64.whl", hash = "sha256:d6a8167b5ac79ad05c37714ba8c3551d256c66c68e37ebbfdfea0f0fdcd01a14", size = 38585053, upload-time = "2026-12-08T12:11:53.917Z" },
+    { url = "https://files.pythonhosted.org/packages/33/0b/aca0220444fd1c1a166167af23523bd53d49177901a86469efb40ecfb7e8/frida-17.31.1-cp37-abi3-manylinux_2_17_armv7l.whl", hash = "sha256:05566172da8c529a0d2768cbb695cc1e789b7e83312812d5afb96e54defdea58", size = 28539619, upload-time = "2026-12-08T12:11:56.887Z" },
+    { url = "https://files.pythonhosted.org/packages/b5/c6/f393884fe44e9fc00c7d5a46fc8648f2402f4338ac1d7fd90ae77c45093b/frida-17.31.1-cp37-abi3-manylinux_2_5_i686.whl", hash = "sha256:994d9e1309440c618dcb4c2b724adf200ffb030a34de4cba767281c22b78802e", size = 31384988, upload-time = "2026-12-08T12:11:59.63Z" },
+    { url = "https://files.pythonhosted.org/packages/bb/7a/563ed0da62b5f7787a2f80c343ca4df49e7839bf4d157ba902ce4c076a44/frida-17.31.1-cp37-abi3-manylinux_2_5_x86_64.whl", hash = "sha256:cabed2261b6c9fe38609374bbaf58c107857d79a0eea16839698c4184a07c9d7", size = 52912605, upload-time = "2026-12-08T12:12:03.017Z" },
+    { url = "https://files.pythonhosted.org/packages/5c/5e/8c9e9826b6be20a14385e3bac9d025ed029f31ccf3603ab456f1073d94ad/frida-17.31.1-cp37-abi3-win32.whl", hash = "sha256:20f42eef96e2d8c2f558298fb2f3b12e17374fc08f5b901124ed8817af270e31", size = 55051053, upload-time = "2026-12-08T12:12:06.537Z" },
+    { url = "https://files.pythonhosted.org/packages/83/53/b96848f6400dbd9e632e77b8ab50d94568935e676baf0451952954d13f8f/frida-17.31.1-cp37-abi3-win_amd64.whl", hash = "sha256:0db310c9104d65cc33271fa6d507e19487cc5bc36feb5ac696ffc2b688d1eabe", size = 61370316, upload-time = "2026-12-08T12:12:10.741Z" },
+    { url = "https://files.pythonhosted.org/packages/b4/f7/d2c89e9bc352adfa17101d42aa6c09a9b7c91f0c7ee7abe7489902a85790/frida-17.31.1-cp37-abi3-win_arm64.whl", hash = "sha256:8241f3972a6bdbdbc01022ddeadf44e9079e18f79b00617acd17b27c6064a147", size = 72860519, upload-time = "2026-12-08T12:12:15.31Z" },
 ]
 
 [[package]]
@@ -154,7 +154,7 @@ dev = [
 
 [package.metadata]
 requires-dist = [
-    { name = "frida", specifier = "==17.30.0" },
+    { name = "frida", specifier = "==17.31.1" },
     { name = "frida-tools", specifier = "==14.13.2" },
 ]
 
